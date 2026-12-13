@@ -23,5 +23,6 @@
 - Cập nhật trạng thái và tiêu chí nghiệm thu trong `ROADMAP.md`.
 
 ## Trạng thái hiện tại
-- Giai đoạn 0 có tài liệu đề xuất trong `DESIGN.md` và `ROADMAP.md`, đang chờ chủ dự án duyệt.
-- Chưa được viết code ứng dụng hoặc tự chuyển sang Giai đoạn 1.
+- Chủ dự án đã yêu cầu tiếp tục sau Giai đoạn 0; Giai đoạn 1 đang triển khai theo `ROADMAP.md`.
+- Chỉ làm nền tảng Giai đoạn 1; không bắt đầu đăng nhập/phân quyền của Giai đoạn 2 cho đến khi Giai đoạn 1 được nghiệm thu.
+- XAMPP installer hiện bị Windows Application Control chặn; không tìm cách vượt qua chính sách này.

@@ -1,7 +1,7 @@
 # MYIDOL – Kế hoạch triển khai đề xuất
 
 **Thời gian mục tiêu:** 16/11/2026 – 25/01/2027 (10 tuần)  
-**Trạng thái:** Giai đoạn 0 đã có bản thiết kế đề xuất; chờ chủ dự án duyệt. Chưa bắt đầu lập trình.  
+**Trạng thái:** Chủ dự án đã yêu cầu tiếp tục sau Giai đoạn 0; Giai đoạn 1 đang triển khai. XAMPP bị Windows Application Control chặn nên chưa thể kiểm thử runtime/database.
 **Repo lúc khảo sát:** Thư mục chưa có file dự án và chưa phải Git repository. Chưa phát hiện công nghệ đã được triển khai. Stack dưới đây là mục tiêu theo yêu cầu, không phải kết quả kiểm chứng từ code hiện có.
 
 ## Kết quả khảo sát ban đầu
@@ -50,5 +50,16 @@ Sau mỗi giai đoạn, trước khi đề xuất chuyển tiếp:
 
 - [x] Khảo sát repo ban đầu (thư mục trống; chưa có Git).
 - [x] Lập thiết kế đề xuất: Use Case, kiến trúc, ERD khái niệm, bảo mật và kiểm thử (`DESIGN.md`).
-- [ ] Chủ dự án xem xét/chốt các giả định và duyệt tài liệu Giai đoạn 0.
-- [ ] Chỉ sau khi duyệt mới bắt đầu Giai đoạn 1.
+- [x] Chủ dự án yêu cầu tiếp tục sau Giai đoạn 0 (13/12/2026); các giả định nghiệp vụ chưa chốt vẫn được ghi ở `DESIGN.md` mục 9.
+- [x] Bắt đầu Giai đoạn 1: cấu trúc PHP, cấu hình `.env`, PDO, schema nền và giao diện responsive.
+- [ ] Cài/chạy XAMPP PHP 8.4 và MariaDB để kiểm tra runtime, kết nối DB và tạo schema.
+- [ ] Nghiệm thu Giai đoạn 1 sau khi các bước kiểm tra trên đạt.
+- [ ] Chỉ bắt đầu Giai đoạn 2 sau khi chủ dự án chấp nhận kết quả Giai đoạn 1.
+
+### Báo cáo Giai đoạn 1 (đang làm)
+
+- Đã tạo `.gitignore`, `.env.example`, `src/Support/Environment.php`, `src/Database/Connection.php`, `src/bootstrap.php`, `public/index.php`, `public/assets/css/style.css` và `database/schema.sql`.
+- Đã cập nhật `README.md` với cách cài/chạy local và ghi rõ không cần Composer/thư viện PHP ngoài ở nền tảng hiện tại.
+- Đã tải XAMPP 8.4.28 từ liên kết Apache Friends/SourceForge; SHA-1 khớp checksum Apache Friends (`3f3344e7efe586013ee8d17f30e5b1f2df5bd931`).
+- Installer chưa chạy: Windows Application Control chặn file. XAMPP và PHP chưa được cài; chưa thể kiểm tra cú pháp PHP bằng PHP, kết nối PDO hoặc chạy schema trên MariaDB.
+- Không dùng dữ liệu giả hoặc tài khoản thật. Schema mới chỉ tạo database nền, bảng migration và bảng tài khoản khung; chưa có luồng tài khoản.

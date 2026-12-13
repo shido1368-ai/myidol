@@ -1,0 +1,16 @@
+# Local configuration and credentials
+/.env
+/config/local.php
+
+# Dependencies and generated files
+/vendor/
+/storage/logs/*
+!/storage/logs/.gitkeep
+/storage/cache/*
+!/storage/cache/.gitkeep
+
+# IDE and operating system files
+/.idea/
+/.vscode/
+/.DS_Store
+Thumbs.db
